@@ -1,4 +1,4 @@
-# Briefly URL Shortener
+# Briefly: URL Shortener with FastAPI
 
 A simple, fast, and scalable URL shortener service built with FastAPI and SQLAlchemy.
 
@@ -77,3 +77,9 @@ The project uses `pytest` for automated testing. You can run the test suite to v
 ```bash
 pytest
 ```
+
+## Related projects
+
+- [Distributed Rate Limiter](https://github.com/anandtopu/rate-limiter): FastAPI, Redis and Lua
+- [Distributed Job Scheduler](https://github.com/anandtopu/job-scheduler): FastAPI, Cassandra and Redis
+- [Local Delivery System](https://github.com/anandtopu/local-delivery): FastAPI, PostgreSQL, Redis and React
